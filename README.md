@@ -1,3 +1,24 @@
+# Repository Relocation Notice
+
+> **This repository has been consolidated into the Windows
+> Unquoted Service Paths Security Assessment and Remediation
+> Toolkit.**
+
+The consolidated repository is the primary location for
+future documentation updates and maintenance.
+
+**[Visit the Consolidated Repository](https://github.com/port-zero-cyber/unquoted-service-paths)**
+
+This original repository is retained for historical
+reference, attribution, licensing, and preservation
+of its development history.
+
+The original documentation below is preserved for
+historical purposes.
+
+---
+
+
 # lab-demo-unquoted-service-paths
 In this lab-based demonstration, we walk through a realistic exploitation scenario involving a common misconfiguration on Windows systems, unquoted service paths. This vulnerability can allow local privilege escalation by abusing how Windows handles file paths for services with spaces and no quotation marks.
 
